@@ -12,7 +12,7 @@ Sun Peaks' daily operations update, lift hours, and trails per zone
 ## Assistant tools
 
 The hub's assistant (e.g. the voice app) can look up lifts and runs through two read-only tools,
-offered in every mode (guest, dashboard and owner). The hub only offers them when `lift_status`
+offered to both roles (guest and admin). The hub only offers them when `lift_status`
 is in its `assistant_apps` setting (Settings > Location > Assistant).
 
 | Tool | Params | Answers |
